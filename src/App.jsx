@@ -184,7 +184,7 @@ export default function WeatherApp() {
         {/* Navbar */}
         <nav className="flex justify-between items-center mb-8">
           <div className="text-2xl font-semibold tracking-wide flex items-center gap-2">
-            <Cloud className="w-6 h-6" /> <span className="bg-gradient-to-r from-sky-500 to-emerald-400 bg-clip-text text-transparent">SkyCast</span>
+            <Cloud className="w-6 h-6" /> <span className="bg-gradient-to-r from-sky-500 to-emerald-400 bg-clip-text text-transparent">Nimbus</span>
           </div>
           <div className="flex items-center gap-4 text-sm">
             <a href="#" className="hover:text-sky-700 text-slate-700 dark:text-white/90 dark:hover:text-sky-300">Home</a>
@@ -201,7 +201,7 @@ export default function WeatherApp() {
         </nav>
 
         {/* Search */}
-          <div className="flex items-center gap-2 mb-8 rounded-2xl p-2 bg-white/80 backdrop-blur-xl ring-1 ring-slate-200/70 shadow-[inset_0_1px_0_rgba(255,255,255,0.5)] dark:bg-slate-900/60 dark:ring-white/10">
+          <div className="flex items-center gap-2 mb-8 rounded-2xl p-2 liquid-glass">
           <Search className="text-sky-700 w-5 h-5 ml-2 dark:text-sky-200" />
           <input
             type="text"
